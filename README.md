@@ -1,5 +1,7 @@
 # Short telomere clonal hematopoiesis
-This repository is an archive for the bioinformatic code required to reproduce the evolutionary modeling and clone-based WGS data analyses presented in *Schratz et al. (TBD)*.
+This repository is an archive for the bioinformatic code required to reproduce the evolutionary modeling and clone-based WGS data analyses presented in the following publication:
+
+[Schratz KE\*, Tassia MG\*, Iyer S, Liu ED, Yan S, Biddanda A, Blackford AL, McCoy RC, Armanios M. (2026). Parallel evolution of *TERT* promoter mutations in human hematopoietic stem cells. *Cell Stem Cell*.](https://doi.org/10.1016/j.stem.2026.11.011) \*Equal contributions
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24139210.svg)](https://doi.org/10.5281/zenodo.24139210)
 
